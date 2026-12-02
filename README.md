@@ -145,3 +145,11 @@ Paleta tirada do Instagram @igrejaabacuritiba: preto `#070b0b`, petróleo `#0c35
 - Criados por `criarFormulariosNovos` (o id fica nas propriedades `FORM_BATISMO`, `FORM_MEMBRO`, `FORM_GC`). **Sem fluxo**: a pessoa entra no BotConversa com a etiqueta `batismo` / `membro_servir` / `quer_gc` e a secretaria recebe o aviso.
 - Teste 12/11 15:23 OK (aviso + etiqueta no contato "Wagner Transborda").
 - Pendente: o Valdir adicionar a Carlene (Secretaria) como colaboradora nos 3 Forms, quando ela mandar o e-mail.
+
+## 27/11–02/12/2026 — Reserva de Templo e Salas pelo bot (pedido do Valdir) ✅ FECHADO
+
+- Fluxo **"Reserva de Salas Aba Cwb"** (id 9419270) no BotConversa (Companhia 197700), feito a partir do doc do Valdir `Fluxo_BotConversa_Reserva_Salas_ABA_Curitiba.docx`.
+- Entrada: **Menu Principal Aba Cwb** (8620983) › Resposta 6 **"Reservar Templo e Salas"** › Conexão de Fluxo.
+- Caminho: boas-vindas + regras (pedir com **72h** de antecedência, secretaria responde em até **24h**, reserva só vale depois da confirmação) → 12 perguntas salvas em campos `reserva_*` (email, motivo, departamento, solicitante, telefone, espaco, acesso, pessoas, data1, data2, hora_inicio, hora_fim) → resumo com **Confirmar envio / Refazer solicitação** → Ação: atribuir e abrir atendimento para a **Carleni** + notificar a Carleni por WhatsApp com a ficha → mensagem final "Solicitação enviada com sucesso!".
+- A secretaria confirma respondendo a pessoa na conversa do **Inbox**; se a data não der, a 2ª opção já vem na ficha.
+- 02/12: explicado à Secretaria pelo WhatsApp. ⏳ Teste real fica com o **Valdir**.
