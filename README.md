@@ -153,3 +153,15 @@ Paleta tirada do Instagram @igrejaabacuritiba: preto `#070b0b`, petróleo `#0c35
 - Caminho: boas-vindas + regras (pedir com **72h** de antecedência, secretaria responde em até **24h**, reserva só vale depois da confirmação) → 12 perguntas salvas em campos `reserva_*` (email, motivo, departamento, solicitante, telefone, espaco, acesso, pessoas, data1, data2, hora_inicio, hora_fim) → resumo com **Confirmar envio / Refazer solicitação** → Ação: atribuir e abrir atendimento para a **Carleni** + notificar a Carleni por WhatsApp com a ficha → mensagem final "Solicitação enviada com sucesso!".
 - A secretaria confirma respondendo a pessoa na conversa do **Inbox**; se a data não der, a 2ª opção já vem na ficha.
 - 02/12: explicado à Secretaria pelo WhatsApp. ⏳ Teste real fica com o **Valdir**.
+
+## 17/12/2026 — Lista de espera dos cursos + apresentação de bebê 2027 + cultos de fim de ano
+
+**Lista de espera automática (pedido do Valdir)** — montada e conferida na tela; ⏳ falta ver o primeiro "Sim" real cair na planilha.
+- Fluxos **Curso de Batismo (Novo Convertido)** (9436896) e **Curso de Integração e Membresia (Visitante)** (9436917).
+- "Sim" → Ação (etiqueta + aviso + `Data_e_hora_atual`) → Integração Google Sheets (inserir nova linha) → mensagem final.
+- Planilha "Lista de Espera dos Cursos - Igreja ABA", no Drive da conta do financeiro da igreja; abas Batismo e Integração; colunas Data, Nome, WhatsApp, Curso, Status ("Aguardando"), Observações. Acesso restrito. ⚠️ Não pôr o link neste repositório (é público).
+- A pergunta da integração chega ~2 dias depois do formulário de visitante (1h boas-vindas, +24h vídeo, +1 dia pergunta).
+
+**Apresentação de bebê 2027 (pedido da secretaria)** — fluxo **Menu Celebrações e Cerimônias Aba Cwb** (8621011): 3º domingo do mês, até 4 crianças, só os pais no púlpito, convidados na foto no fim do culto. ⏳ A secretaria muda o texto do Forms (ainda dizia 2º e 4º domingo).
+
+**Cultos de fim de ano (pedido da secretaria)** — fluxo **Menu Principal Aba Cwb** (8620983) › Horário dos Cultos: aviso de que em 27/12 e 03/01 só há o culto da manhã, às 10h. ⏳ **Tirar essa frase depois de 03/01/2027.**
