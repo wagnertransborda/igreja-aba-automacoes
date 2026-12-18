@@ -165,3 +165,11 @@ Paleta tirada do Instagram @igrejaabacuritiba: preto `#070b0b`, petróleo `#0c35
 **Apresentação de bebê 2027 (pedido da secretaria)** — fluxo **Menu Celebrações e Cerimônias Aba Cwb** (8621011): 3º domingo do mês, até 4 crianças, só os pais no púlpito, convidados na foto no fim do culto. ⏳ A secretaria muda o texto do Forms (ainda dizia 2º e 4º domingo).
 
 **Cultos de fim de ano (pedido da secretaria)** — fluxo **Menu Principal Aba Cwb** (8620983) › Horário dos Cultos: aviso de que em 27/12 e 03/01 só há o culto da manhã, às 10h. ⏳ **Tirar essa frase depois de 03/01/2027.**
+
+## 18/12/2026 — Café de Integração (apostilas Projeto Visitante e Projeto Novo Convertido do Valdir)
+
+O Valdir mandou as apostilas de procedimento (manual + apresentação para a equipe). No bot, mudou só a pergunta de terça:
+- **Visitante** — fluxo 9436917 (nome no painel ainda "Curso de Integração e Membresia (Visitante)"): a pergunta agora é o **Café de Integração** (último domingo do mês, no horário do culto). Confirmação, aviso para a Carleni e coluna Curso da planilha = "Café de Integração" (aba Integração). O curso maior de Integração e Membresia (após 6 meses) fica fora do bot.
+- **Novo convertido** — fluxo 9436896: depois da pergunta do batismo, a Ação final (antes "atribuir e abrir atendimento Carleni") virou etiqueta `novo_convertido` → **Conexão de Fluxo para 9436917**, então ele também recebe o convite do café. O atendimento com a Carleni é aberto no fim do fluxo do café. Sim no batismo → aba Batismo (turma abre ao chegar a 20 inscritos); Sim no café → aba Integração.
+- Conferido depois de recarregar a página. ⏳ Primeiro caso real.
+- ⏳ "Relação de terça para a secretaria e o setor da semana" (apostila): o Valdir passa quem é o setor da semana depois das férias (ficou para 2027).
